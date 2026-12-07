@@ -1,0 +1,30 @@
+# Python backend for club management
+__pycache__/
+*.py[cod]
+
+# Python compiled files
+*$py.class
+*.so
+
+.Python
+env/
+venv/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Logs and local files
+*.log
+.env
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
