@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py @F1re-03
+/src/backend/database.py @F1re-03
+/src/backend/routers/auth.py @F1re-03
+
+# The frontend will need refactored soon to a modern framework.
+/src/static/ @F1re-03
